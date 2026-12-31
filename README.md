@@ -42,5 +42,5 @@
 ## 💡 Interests  
 
 <p align="center">
-  Finance · Blockchain & Crypto · AI · Quantitative Trading
+  Software · AI/ML · Finance · Blockchain ·
 </p>
